@@ -1,0 +1,458 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --P:#14B8A6;
+    --S:#0F766E;
+    --B:#F8FAFC;
+    --TXT:#0F172A;
+    --T:#475569;
+    --D:#E2E8F0;
+    --BT:#0D9488;
+}
+header {
+    background-color: var(--P);
+    background: url("../img/12.jpg")no-repeat;
+    background-size: cover;
+    background-position:  top left;
+    height: 500px;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-flow: column;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1em; 
+
+}
+
+ header > div#menufixo {
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+    color: #F1F5F9;
+    background-color: var(--S); 
+}
+ header > div#menufixo > div#icone  {
+   background: url("../img/icon.png")no-repeat;
+   background-position: center;
+   background-size: cover;
+   height: 40px;
+   width: 100px;
+ }
+ header > div#menufixo >  {text-transform: capitalize;cursor: pointer;}
+
+ header > div#menufixo > div#menubt {
+    float: right;
+    margin-top: -30px;
+    color: var(--RS);
+    cursor: pointer;
+}
+
+nav#menu {
+    display: none;
+}
+
+ul {
+    list-style: none;
+}
+
+ header > div#menufixo  > nav > ul > li {
+    text-transform: capitalize;
+    cursor: pointer;
+    padding: 10px;
+}
+a {
+    text-decoration: none;
+    color: var(--RS);
+}
+
+li:hover {
+    border-bottom: 1px solid; 
+}
+#prgf {
+    margin-bottom: 100px;
+}
+
+div#textoh {
+    padding: 15px;
+}
+div#textoh > h1{
+    font-size: 2.5em;
+
+}
+p#txth {
+    margin-top: 10px;
+}
+
+p#caixabt {
+    margin-top:50px ;
+}
+p#caixabt > a {
+
+}
+p#caixabt > a > button {
+    height: 50px;
+    padding: 10px;
+    cursor: pointer;
+    text-transform: capitalize;
+    background-color: var(--BT);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 7px;
+}
+p#caixabt > a > button#bts {
+    background-color: white;
+    color: var(--BT);
+}
+
+
+p#caixabt > a > button:hover {
+    background-color: white;
+    color: var(--BT);
+}
+
+
+                         /*ESTILIZAÇÕES PRINCIPAIS- CONTAINER*/
+
+main {
+
+    flex: 1;
+}
+
+section#cons {
+    margin-bottom: 70px;
+}
+section.container {
+    padding: 15px;
+    background-color:var(--P);
+    margin-bottom: 70px;
+
+}
+
+h2 {
+    text-align: center;
+    color: white;
+}
+
+section.container > p {
+    text-align: center;
+}
+section.container > article {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+section.container > article  > div.itens {
+    background-color: var(--P);
+    width: 75%;
+    padding: 20px;
+    margin: 20px;
+    color: white;
+    
+}
+
+main >  section.container > article  > div.itens > h3 {
+    margin-bottom: 5px;
+    margin-top: 7px;   
+}
+
+#cardD {
+    background-color: var(--B);
+    color: black;
+    border-radius: 7px;
+    box-shadow: 2px 3px 10px gray;
+}
+
+                                                   /*ESTILIZAÇÕES SESSÃO FACILIDADE E SERVICOS*/
+
+section#Cfs{
+    background-color: var(--B);
+}
+
+section#Cfs > h2 > span#Fac {
+    color: var(--P);
+}
+
+section#Cfs > h2 > span#Ser {
+    color: var(--TXT);
+}
+
+ p.Cfsp {
+    border-bottom: 1px solid;
+    padding: 5px;
+    
+}
+
+div#itensft {
+    height: 160px;
+    background: url("../img/15.jpg")no-repeat;
+    background-position: center ;
+    background-size: cover;
+}
+
+
+
+
+                                     /*ESTILIZAÇÕES SESSÃO CONSULTA*/
+section#cons {
+     
+    margin: 0 auto;
+    width: 90vw;
+
+}
+
+section#cons > article {
+    background: url("../img/images.jpeg")no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 20px;
+    height: 350px;
+
+}
+
+section#cons > article > p {
+    margin-top: 100px;
+    font-size: 1.4em;
+    color: var(--TXT);
+
+}
+
+section#cons > article > button {
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: capitalize;
+    background-color: var(--BT);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 7px;
+}
+
+
+                         /*ESTILIZAÇÕES ADICIONAIS*/ 
+
+
+
+                                                /*ESTILIZAÇÕES TESTEMUNHO DOS PACIENTES*/ 
+
+
+h3,h2 {
+    color: var(--TXT);
+}
+section.container > h2 {
+    margin-bottom: 5px;
+}
+section.container > p.txtTP {
+    color: var(--T);
+}
+
+section.container > article > div#itensTP {
+    background-color: white;
+}
+
+section.container > article > div#itensTP > p.ftTP {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    border: 1px solid black;
+    background: url("../img/eliseu.png") no-repeat;
+    background-position: top;
+    background-size: cover;
+}
+section.container > article > div#itensTP > p#FtF {
+    background: url("../img/Pedro.jpg");
+    background-position: top;
+    background-size: cover;
+}
+section.container > article > div#itensTP > p.txtTP {
+    color: var(--T);
+}
+
+
+                                                     /*ESTILIZAÇÕES NOSSA EQUIPE*/ 
+
+
+main > section#tems {
+    background-color: var(--B);
+    text-align: center;
+}
+
+main > section#tems > h2 {
+    margin-bottom: 5px;
+}
+
+main > section#tems > article> div#itensTfta {
+    background: url("../img/edson.jpg") no-repeat;
+    background-size: cover;
+    background-position: center top;
+    border-radius: 10px;
+    height: 250px;
+    color: var(--P);
+}
+
+main > section#tems >article> div#itensTftb {
+    background: url("../img/irene.jpg") no-repeat;
+    background-size: cover;
+    background-position: center top;
+    border-radius: 10px;
+    height: 250px;
+    color: var(--P);
+}
+main > section#tems >article> div#itensTftc {
+    background: url("../img/13.jpg") no-repeat;
+    background-size: cover;
+    background-position: center top;
+    border-radius: 10px;
+    height: 250px;
+    color: var(--P);
+    
+}
+h3.Pessoa {
+    color: var(--P);
+    
+}
+
+                                              /* FIM ESTILIZAÇÕES NOSSA EQUIPE*/ 
+
+
+
+
+footer {
+    background-color: var(--BT);
+    
+    
+}
+footer > div {
+    font-size: 1.1em;
+    text-align: center;
+    padding: 7px;
+  
+}
+footer  > section.Focaixa >  div {
+    font-size: 1.1em;
+    padding: 15px;
+    
+}
+
+footer  > section.Focaixa > article {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: start;
+    align-items: start;
+    padding: 15px;
+}
+footer  > section.Focaixa > article > div {
+    margin: 7px;
+    
+  
+}
+
+footer  > section.Focaixa > article > div > ul {
+    display: block;
+    margin: 4px;
+    
+}
+footer  > section.Focaixa > article > div > ul > span {
+    display: block;
+    padding: 4px;
+    margin: 7px;
+    
+    
+ 
+}
+
+footer  > section.Focaixa > article > div > ul > li  > a {
+    color:var(--TXT);   
+}
+
+footer  > section.Focaixa > article > div > ul > li  > a:hover {
+    color: var(--P);
+    
+}
+
+
+
+
+
+@media (min-width:768px){
+    
+    div#menufixo {
+        display: flex;
+        flex-flow: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    div#menubt {
+        display: none;
+    }
+    nav#menu {
+        display: flex;  
+    }
+
+    ul {
+        display: flex;
+         flex-flow: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #prgf {
+    margin-bottom: 140px;
+}
+
+
+
+section.container > article {
+    flex-flow: row wrap;
+}
+
+section.container > article  > div.itens {
+    width: 30%;  
+}
+
+    footer  > section.Focaixa > article {
+    flex-flow: row wrap;
+    justify-content: space-around;
+
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

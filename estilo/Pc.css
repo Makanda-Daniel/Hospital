@@ -1,0 +1,32 @@
+
+section.container > article  > div.itens {
+    width: 20%;  
+}
+
+#prgf {
+    margin-bottom: 110px;
+}
+
+div#textoh {
+    padding: 15px;
+    width: 85%;
+}
+div#textoh > h1{
+    font-size: 3.5em;
+
+}
+
+p#caixabt > a > button {
+    height: 70px;
+    width: 160px;
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
