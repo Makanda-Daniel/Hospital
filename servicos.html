@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <script src="https://kit.fontawesome.com/54fc0ed631.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="estilo/style.css">
+    <title>servicos</title>
+    <style>
+        header.Cservicos {
+            
+            background: url("img/11.jpg")no-repeat;
+            background-position: top left;
+            background-size: cover;
+        }
+        h1 {
+            color: var(--P);
+        }
+        #txth {
+            color: var(--T);
+        }
+        section#cons {
+            margin-bottom: 70px;
+        }
+
+        section.container {
+            margin-bottom: 70px;
+        }
+
+          header.Cservicos>div#textoh >p#caixabt> button{
+            height: 50px;
+            padding: 10px;
+            cursor: pointer;
+            text-transform: capitalize;
+            background-color: var(--BT);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 1px 1px 7px;
+
+          }
+
+        section#cons {
+            
+            width: 100%;
+        }
+        section#cons >article#consulta {
+            display: flex;
+            flex-flow: column;
+            background: url("img/14.jpg")no-repeat;
+            background-position: top left;
+            background-size: cover;
+        }
+        section#cons >article#consultam {
+             display: flex;
+            flex-flow: column;
+            background: url("img/16.jpg")no-repeat;
+            background-position:   center;
+            background-size: cover;
+
+        }
+
+
+
+        section#cons >article#consulta>  button{
+            height: 50px;
+            padding: 10px;
+            cursor: pointer;
+            text-transform: capitalize;
+            background-color: var(--BT);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 1px 1px 7px;
+        } 
+
+      
+
+        #CardsItens {
+            background-color:white;   
+            color: var(--T);
+            border-radius: 7px;
+            box-shadow: 2px 3px 10px gray;
+        }
+
+        @media (min-width:768px){
+            article {
+                display: flex;
+                flex-flow: row wrap;
+                
+            }
+
+            #CardsItens {
+                width: 40%;
+            }
+        }
+
+                @media (min-width:1024px){
+
+
+            #CardsItens {
+                width: 20%;
+            }
+            #textoh {
+                font-size: 2em;
+            }
+
+                      header.Cservicos>div#textoh >p#caixabt> button{
+            height: 70px;
+            width: 200px;
+            text-transform: uppercase;
+
+          }
+        }
+
+    </style>
+</head>
+<body>
+     <header class="Cservicos">
+        <div id="menufixo">
+            <div id="icone"></div>
+            <div id="menubt"><i class="fa-solid fa-bars fa-xl" style="color: #14B8A6;"></i></div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">inicio</a></li>
+                    <li><a href="servicos.html">servicos</a></li>
+                    <li><a href="sobre.html">sobre</a></li>
+                    <li><a href="contacto.html">contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p id="prgf"></p>
+        <div id="textoh">
+            <h1>Nossos Serviços.</h1>
+            <p id="txth">
+                Cuidado médico completo, moderno e acessível para você.
+            </p>
+            <p id="caixabt">
+                <button>Agendar consulta</button> 
+            </p>
+        </div>
+    </header>
+
+        <p id="prgf"></p>
+        <main>
+             <section class="container">
+            <h2>Principais Serviços</h2>
+            <article>
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-hospital-user fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Consulta Geral</h3>
+                    <p>
+                        Atendimento geral, completo para todas as idades.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-briefcase-medical fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Emergência</h3>
+                    <p>
+                        Atendimento rápido e sempre 24 horas.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-user-nurse fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Especialidades</h3>
+                    <p>
+                        Médicos especialistas em diversas áreas.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-notes-medical fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Exames</h3>
+                    <p>
+                        Diagnóstico moderno e preciso.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <section id="cons">
+            <article class="consultm" id="consultam">
+                <p>
+                    Consultas online 24/7 <br>
+                    Fale com um médico sem sair de casa. 
+                </p>
+                <button class="bt">Saiba Mais</button>
+    
+            </article>
+        </section>
+
+
+         <section class="container">
+            <h2>Como Funciona</h2>
+            <article>
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-1 fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Escolha o Serviço</h3>
+                    <p>
+                        Escolha o servico  que necessitas.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-2 fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Agende</h3>
+                    <p>
+                        Agende no dia que estarás disponível.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-3 fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Atendimento</h3>
+                    <p>
+                        Pronto atendimento excepcional.
+                    </p>
+                </div>
+
+                <div class="itens" id="CardsItens" data-aos="fade-up" data-aos-duration="1000">
+                    <span><i class="fa-solid fa-4 fa-xl" style="color: #14B8A6;"></i></span>
+                    <h3>Acompanhamento</h3>
+                    <p>
+                        acompanhamento personalizado.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <section id="cons">
+            <article id="consulta">
+                <p>
+                    Cuide da sua saúde hoje <br>
+                    Agende agora sua consulta com nossos especialistas. 
+                </p> 
+                    <button class="bt">Agendar Consultas</button>
+            </article>
+        </section>
+        </main>
+
+
+
+    <footer>
+        <section class="Focaixa">
+            <article>
+                <div>
+                    <h2>Links Rápidos</h2>
+                    <ul>
+                        <li><a href="index.html">inicio</a></li>
+                        <li><a href="localizar.html">localizar</a></li>
+                        <li><a href="sobre.html">Sobre nós</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contactos</h2>
+                    <ul class="redico">
+                        <span><i class="fa-brands fa-linkedin fa-2xl" style="color: #14B8A6;"></i></span>
+                        <span><i class="fa-brands fa-instagram fa-2xl" style="color: #14B8A6;"></i></span>
+                        <span><i class="fa-brands fa-facebook fa-2xl" style="color: #14B8A6;"></i></span>
+                    </ul>
+                </div>
+            </article>
+        </section>
+        <hr>
+        <div>Desenvolvido Pelo - Celso Miranda & Makanda Daniel</div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+          AOS.init();
+    </script>
+    <script src="jScript/jss.js"></script>
+</body>
+</html>

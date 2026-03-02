@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/54fc0ed631.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="estilo/style.css">
+    <title>Contacto</title>
+    <style>
+        header.Ccontacto {
+            background: rgb(65, 49, 49);
+            background: none;
+        }
+        main {
+
+        }
+
+        section#Ccontacto {
+            text-align: center;
+            margin-top: -350px;  
+        }
+        section#Ccontacto > div > h1 {
+            margin-top: 10px;
+            color: var(--TXT);
+        }
+        section#Ccontacto > div > p {
+            margin-top: 10px;
+            color: var(--T);
+        }
+        section#caixaF {
+            margin-top: 50px;
+            text-align: center;
+            
+        }
+        section#caixaF > article  {
+            
+            margin: 0 auto;
+            width: 90vw;
+
+        }
+        
+        section#caixaF > article > form > input {
+            width: 70%;
+            height: 50px;
+            margin-bottom: 10px;
+            border: none;
+            border-bottom: 1px solid var(--BT);
+            outline: none;
+            padding: 10px;
+        } 
+        section#caixaF > article > form > textarea {
+            width: 70%;
+            height: 100px;
+            padding: 10px;
+            text-align: left;
+        }
+
+         section#caixaF > article > form > button {
+            width: 70%;
+            height: 50px;
+            cursor: pointer;
+            padding: 10px;
+            cursor: pointer;
+            text-transform: capitalize;
+            background-color: var(--BT);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 1px 1px 7px;
+
+         }
+
+         section#redes  {
+            text-align: center;
+            margin-top: 90px;
+            margin-bottom: 35px;
+         }
+         section#redes > article > p {
+            color: var(--T);
+            margin-top: 7px;
+         }
+         section#redes > article > div {
+            padding: 10px;
+            margin-top: 20px;
+         }
+            section#redes > article > div >span {
+            padding: 15px;
+          
+         }
+         
+        @media (min-width:768px){
+        section#caixaF > article  {
+            
+            margin: 0 auto;
+            width: 75vw;
+
+        }
+        }
+
+        @media (min-width:1024px){
+
+        section#caixaF > article  {
+            
+            margin: 0 auto;
+            width: 65vw;
+
+        }
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <header class="Ccontacto">
+        <div id="menufixo">
+            <div id="icone"></div>
+            <div id="menubt"><i class="fa-solid fa-bars fa-xl" style="color: #14B8A6;"></i></div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">inicio</a></li>
+                    <li><a href="servicos.html">servicos</a></li>
+                    <li><a href="sobre.html">sobre</a></li>
+                    <li><a href="contacto.html">contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <main>
+        <section id="Ccontacto">
+            <div>
+             <h1>Fale cononsco ou entre em contacto</h1>
+                <p>
+                   Estamos aqui para ajudar você
+                </p>
+            </div>
+        </section>
+
+        <section id="caixaF">
+            <article>
+                <form action="#">
+                    <input type="text" placeholder="Nome completo"  required> <br>
+                    <input type="email" placeholder="E-mail"  required> <br>
+                    <input type="number" placeholder="Número"  required> <br>
+                    <textarea name="" id="s" placeholder="Mensagem" required></textarea>
+                    <button type="submit">Enviar</button>
+                    </form>
+                </article>
+        </section> 
+            
+       
+     
+        <section id="redes">
+            <article>
+                <h2>Nossas redes socias</h2>
+                <p>clique nos ícones e acesse direitamente as nossas redes socias</p>
+                <div>
+                    <span><i class="fa-brands fa-facebook fa-2xl" style="color: #14B8A6;"></i></span>
+                    <span><i class="fa-brands fa-instagram fa-2xl" style="color: #14B8A6;"></i></span>
+                    <span><i class="fa-brands fa-linkedin fa-2xl" style="color: #14B8A6;"></i></span>
+                    <span><i class="fa-brands fa-whatsapp fa-2xl" style="color: #14B8A6;"></i></span>   
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <section class="Focaixa">
+            <article>
+                <div>
+                    <h2>Links Rápidos</h2>
+                    <ul>
+                        <li><a href="index.html">inicio</a></li>
+                        <li><a href="localizar.html">localizar</a></li>
+                        <li><a href="sobre.html">Sobre nós</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contactos</h2>
+                    <ul class="redico">
+                        <span><i class="fa-brands fa-linkedin fa-2xl" style="color: #14B8A6;"></i></span>
+                        <span><i class="fa-brands fa-instagram fa-2xl" style="color: #14B8A6;"></i></span>
+                        <span><i class="fa-brands fa-facebook fa-2xl" style="color: #14B8A6;"></i></span>
+                    </ul>
+                </div>
+            </article>
+        </section>
+        <hr>
+        <div>Desenvolvido Pelo - Celso Miranda & Makanda Daniel</div>
+    </footer>
+        <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+          AOS.init();
+    </script>
+<script src="jScript/jss.js"></script>    
+</body>
+</html>
